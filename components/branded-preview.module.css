@@ -1,0 +1,18 @@
+.container {
+  position: absolute;
+  inset: 0;
+  container-type: size;
+  overflow: hidden;
+}
+
+.artwork {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: var(--art-width);
+  transform: translate(-50%, -50%);
+}
+
+.wordmark {
+  position: absolute;
+  background: url('/images/raentech-logo.svg') center / 94% auto no-repeat;
+}
